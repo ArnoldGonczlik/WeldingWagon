@@ -58,11 +58,9 @@ function WelderGraphic() {
       <rect x="148" y="212" width="34" height="10" rx="5" fill="#171f27" />
       <rect x="198" y="212" width="34" height="10" rx="5" fill="#171f27" />
 
-      <circle cx="292" cy="130" r="7" fill="url(#spark)" />
-      <circle cx="305" cy="119" r="5" fill="url(#spark)" />
-      <circle cx="317" cy="128" r="4" fill="url(#spark)" />
-      <circle cx="301" cy="141" r="4" fill="url(#spark)" />
-      <circle cx="318" cy="142" r="3" fill="url(#spark)" />
+      <circle cx="335" cy="113" r="5" fill="url(#spark)" />
+      <circle cx="337" cy="103" r="4" fill="url(#spark)" />
+      <circle cx="331" cy="95" r="4" fill="url(#spark)" />
 
       <line x1="288" y1="126" x2="330" y2="103" stroke="#9db3c6" strokeWidth="4" strokeLinecap="round" />
     </svg>
